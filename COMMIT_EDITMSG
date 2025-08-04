@@ -1,0 +1,7 @@
+Improve the comment display and fix reply functionality on blog posts
+
+Removes reply form from post.html and adjusts comment styling for better rendering.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: d85d2c82-45fc-4d7b-b96a-3a865cf39543
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/9ca9c224-bcc2-4988-8ee5-ca9d7eda316b/f14b22dc-1c58-4e59-95b0-b6b5bc1ed3d6.jpg
